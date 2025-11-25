@@ -73,8 +73,6 @@ def calcular_idade_em_anos():
         print(f"Ocorreu um erro inesperado: {e}")
 
 
-
-
 if __name__ == "__main__":
     print("--- Executando o Programa 1 (Saudação) ---")
     saudar_usuario()
